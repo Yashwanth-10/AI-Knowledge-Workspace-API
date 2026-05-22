@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+debug.log
+
+# IDE / editor
+.vscode/
+
+# Docker local volumes / data
+mongo_data/
+redis_data/
+qdrant_storage/
+qdrant_data/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Local uploads / temporary files
+uploads/
+temp/
+tmp/
+
+# Local ML models / Hugging Face files
+models/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Local databases
+*.db
+
+# Build artifacts
+dist/
+build/
